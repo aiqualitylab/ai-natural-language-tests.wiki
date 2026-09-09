@@ -1,5 +1,3 @@
-Watching and Quality is about keeping a close eye on how our testing tool works:
-
 * We keep a record of every run — saving what it did, how long it took, and how much it cost.
 * We track spending — showing the cost of each run and warning us if the price suddenly jumps.
 * We link mistakes to their cause — tagging failures so we can spot patterns.
