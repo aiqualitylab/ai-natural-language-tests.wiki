@@ -1,5 +1,3 @@
-# Self-Fixing and Reliability
-
 - Try again when it fails — learn from the error and rewrite the test.
 - Automatically sort and fix failures — find why it broke and fix that.
 - Double-check the buttons exist — confirm page elements are real before saving.
