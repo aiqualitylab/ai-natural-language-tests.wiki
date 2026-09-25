@@ -1,0 +1,11 @@
+- Test the tricky cases too — empty fields, wrong passwords, very long text.
+- Test on different screen sizes — phone, tablet, and desktop widths.
+- Test in different languages — check the key ones a site supports.
+- Check loading and speed — flag pages that are unusually slow.
+- Check basic accessibility — make sure it works with screen readers.
+- Spot missing tests — find buttons and forms with no test and suggest them.
+- Test forms with lots of steps — handle long sign-up flows reliably.
+- Test things behind a login — safely handle pages that need signing in.
+- Test pop-ups and pickers — handle calendars, dropdowns, and pop-ups.
+- Test file uploads and downloads — check uploading and downloading works.
+- Test search results — check a site's search returns sensible results.
