@@ -1,0 +1,15 @@
+- Make all three test types at once — build them in parallel, not one by one.
+- Send each request to the right specialist — handle logins, searches, forms differently.
+- Break big requests into small ones — split vague requests into clear steps.
+- Reuse building blocks — package test logic instead of rewriting it.
+- Make sure the versions agree — check all test versions test the same thing.
+- Reuse page shortcuts — learn a site's layout once and reuse it.
+- Handle a whole list at once — process many requirements together with a summary.
+- Use cheap help for easy jobs — save the powerful option for hard ones.
+- Remember similar requests — treat near-identical requests as the same.
+- Don't repeat identical work — reuse the result of a repeated request.
+- Build parts at the same time — create a test's pieces at once.
+- Trim the page down first — cut a big page to just the part that matters.
+- Do more at the same time — handle several requests simultaneously.
+- Show progress live — display what it's doing step by step.
+- Show text as it's written — stream the result onto the screen live.
