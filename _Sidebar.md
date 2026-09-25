@@ -9,4 +9,3 @@
 - [[Teamwork and Workflows]]
 - [[Safety and Trust]]
 - [[Thoroughness]]
-- [[Getting Started]]
