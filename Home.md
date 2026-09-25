@@ -10,6 +10,3 @@ This tool turns a plain-English request like "test the login page" into a workin
 - [[Teamwork and Workflows]] — Work in a team and fit into existing tools.
 - [[Safety and Trust]] — Keep things safe, private, and cost-controlled.
 - [[Thoroughness]] — Test tricky cases, devices, and harder pages.
-- [[Getting Started]] — Where to begin and what's worth building.
-
-Rule of thumb: add one feature at a time, and only add the next if it's clearly worth it.
