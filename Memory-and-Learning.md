@@ -1,0 +1,18 @@
+- Cleaner approval step — pause for a human and resume smoothly.
+- Pick up where it left off — continue an interrupted run instead of restarting.
+- Rewind and retry — go back to any point and try again with a change.
+- Remember a back-and-forth — keep the full history of an editing conversation.
+- Keep session history — remember the conversation within one session.
+- Long-term memory per site — remember a site's quirks across many runs.
+- Smarter memory search — look up past tests to reuse more effectively.
+- Search in several ways — rephrase a request to find better examples.
+- Mix search styles — combine keyword and meaning-based search.
+- Match small, use big — find via a snippet, build with the full example.
+- Remember tests several ways — store by description, buttons, and checks.
+- Prefer recent examples — use newer ones as a site changes.
+- Show it a good example first — give it a similar past test as a model.
+- Keep the memory tidy — remove duplicates and stay up to date.
+- Learn from corrections — remember a person's fix so it isn't repeated.
+- Get better per website — improve at a site the more it works on it.
+- Spot its own weak spots — flag the requests it handles poorly.
+- Suggest its own improvements — propose better ways to write tests.
