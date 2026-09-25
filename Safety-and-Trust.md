@@ -1,0 +1,7 @@
+- Show the cost up front — estimate time and cost before a big job.
+- Set spending limits — cap how much can be spent per day.
+- Keep private data private — never save real passwords into a test.
+- Ask before doing anything big — confirm before a large or costly batch.
+- Keep an activity log — record who did what, for reviews and audits.
+- Block unsafe content — stop passwords being written straight into files.
+- Review before saving — flag sloppy patterns before saving.
