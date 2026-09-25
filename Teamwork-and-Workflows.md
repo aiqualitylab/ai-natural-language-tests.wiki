@@ -1,0 +1,13 @@
+- Leave comments on tests — let teammates add notes.
+- Approve as a group — require more than one sign-off.
+- See who changed what — keep a history of edits and approvals.
+- Share a library of tests — a shared, searchable collection.
+- Assign follow-ups — turn a failed test into a task for someone.
+- Connect to the team's chat — request tests and get results in chat.
+- Attach to bug reports — auto-create a test that reproduces a bug.
+- Run tests before every release — check everything before changes go live.
+- Post results where people already look — send them to existing boards.
+- Export in common formats — download tests other tools can read.
+- Open a change request automatically — submit passing tests for review.
+- Offer it as a service — let other programs connect to it.
+- Host it properly — run it as a reliable online service for many users.
