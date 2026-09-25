@@ -1,0 +1,12 @@
+- Suggest clearer wording — rewrite a vague request and show the person.
+- Ask a quick question when unsure — one short question beats a wrong guess.
+- Warn about impossible requests — say early if something isn't on the page.
+- Offer examples — show sample requests that work well.
+- Autocomplete as they type — suggest the rest of a request.
+- Read requirements from anywhere — accept documents and spreadsheets, not just typed text.
+- Clean up web pages first — simplify a messy page into a tidy form.
+- Guided first-time setup — walk a new user through their first test.
+- A simple "just try it" mode — one request, a result, zero setup.
+- Templates for common needs — ready-made starts like "test a login."
+- Undo button — easily undo the last change.
+- Friendly error messages — calm, helpful guidance instead of scary errors.
